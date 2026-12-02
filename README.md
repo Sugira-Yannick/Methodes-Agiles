@@ -13,8 +13,6 @@ Scrum et l'agilité appliqués aux projets d'infrastructure et de sécurité, av
 - Modèles prêts à l'emploi : product backlog, user story, tableau Scrum
 - Atelier final : déployer une infrastructure sécurisée en sprints
 
-Le dépôt [Gestion-Projet](https://github.com/Sugira-Yannick/Gestion-Projet) reprend le même cours, présenté sous l'angle du pilotage de projet.
-
 ## Licence
 
 Contenu sous licence [CC BY-NC-SA 4.0](LICENSE) : réutilisation libre en citant la source, sans usage commercial, et partage dans les mêmes conditions.
